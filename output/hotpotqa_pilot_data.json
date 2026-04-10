@@ -1,0 +1,3554 @@
+{
+  "groups": [
+    {
+      "group_id": "q000",
+      "question": "Who wrote the novel '1984' and in what year was it published?",
+      "ground_truth": "George Orwell|1949",
+      "trajectories": [
+        {
+          "traj_id": "q000_t00",
+          "steps": [
+            {
+              "step_type": "think",
+              "content": "Let me search for specific information about Who wrote the novel '1984' and in what year was it...",
+              "token_count": 31
+            },
+            {
+              "step_type": "search",
+              "content": "1984 novel author",
+              "token_count": 3
+            },
+            {
+              "step_type": "observation",
+              "content": "1984 is a dystopian novel by English author George Orwell, published in 1949.",
+              "token_count": 13
+            },
+            {
+              "step_type": "think",
+              "content": "Let me search for specific information about Who wrote the novel '1984' and in what year was it...",
+              "token_count": 66
+            },
+            {
+              "step_type": "search",
+              "content": "1984 publication year George Orwell",
+              "token_count": 5
+            },
+            {
+              "step_type": "observation",
+              "content": "George Orwell wrote 1984, which was published on 8 June 1949 by Secker & Warburg.",
+              "token_count": 15
+            },
+            {
+              "step_type": "think",
+              "content": "Based on the search results, I can now answer the question.",
+              "token_count": 15
+            },
+            {
+              "step_type": "answer",
+              "content": "George Orwell",
+              "token_count": 2
+            }
+          ],
+          "final_answer": "George Orwell",
+          "is_correct": true
+        },
+        {
+          "traj_id": "q000_t01",
+          "steps": [
+            {
+              "step_type": "think",
+              "content": "I should look up some information. Round 1.",
+              "token_count": 127
+            },
+            {
+              "step_type": "search",
+              "content": "best novels of all time",
+              "token_count": 5
+            },
+            {
+              "step_type": "observation",
+              "content": "1984 is a dystopian novel by English author George Orwell, published in 1949.",
+              "token_count": 13
+            },
+            {
+              "step_type": "think",
+              "content": "I should look up some information. Round 2.",
+              "token_count": 117
+            },
+            {
+              "step_type": "search",
+              "content": "1984 publication year George Orwell",
+              "token_count": 5
+            },
+            {
+              "step_type": "observation",
+              "content": "George Orwell wrote 1984, which was published on 8 June 1949 by Secker & Warburg.",
+              "token_count": 15
+            },
+            {
+              "step_type": "think",
+              "content": "I should look up some information. Round 3.",
+              "token_count": 177
+            },
+            {
+              "step_type": "search",
+              "content": "dystopian fiction list",
+              "token_count": 3
+            },
+            {
+              "step_type": "observation",
+              "content": "Dystopian fiction is a genre of speculative fiction...",
+              "token_count": 8
+            },
+            {
+              "step_type": "think",
+              "content": "Based on the search results, I can now answer the question.",
+              "token_count": 15
+            },
+            {
+              "step_type": "answer",
+              "content": "George Orwell",
+              "token_count": 2
+            }
+          ],
+          "final_answer": "George Orwell",
+          "is_correct": true
+        },
+        {
+          "traj_id": "q000_t02",
+          "steps": [
+            {
+              "step_type": "think",
+              "content": "Hmm, let me think about this... Hmm, let me think about this... Hmm, let me think about this... Hmm, let me think about this... Hmm, let me think about this... Hmm, let me think about this... ",
+              "token_count": 308
+            },
+            {
+              "step_type": "search",
+              "content": "best novels of all time",
+              "token_count": 5
+            },
+            {
+              "step_type": "observation",
+              "content": "Top 100 novels include To Kill a Mockingbird, Pride and Prejudice...",
+              "token_count": 11
+            },
+            {
+              "step_type": "think",
+              "content": "Hmm, let me think about this... Hmm, let me think about this... Hmm, let me think about this... Hmm, let me think about this... Hmm, let me think about this... Hmm, let me think about this... Hmm, let me think about this... Hmm, let me think about this... ",
+              "token_count": 415
+            },
+            {
+              "step_type": "search",
+              "content": "dystopian fiction list",
+              "token_count": 3
+            },
+            {
+              "step_type": "observation",
+              "content": "Dystopian fiction is a genre of speculative fiction...",
+              "token_count": 8
+            },
+            {
+              "step_type": "think",
+              "content": "Hmm, let me think about this... Hmm, let me think about this... Hmm, let me think about this... Hmm, let me think about this... ",
+              "token_count": 255
+            },
+            {
+              "step_type": "search",
+              "content": "dystopian fiction list",
+              "token_count": 3
+            },
+            {
+              "step_type": "observation",
+              "content": "Dystopian fiction is a genre of speculative fiction...",
+              "token_count": 8
+            },
+            {
+              "step_type": "think",
+              "content": "Based on the search results, I can now answer the question.",
+              "token_count": 15
+            },
+            {
+              "step_type": "answer",
+              "content": "Ray Bradbury",
+              "token_count": 2
+            }
+          ],
+          "final_answer": "Ray Bradbury",
+          "is_correct": false
+        },
+        {
+          "traj_id": "q000_t03",
+          "steps": [
+            {
+              "step_type": "think",
+              "content": "Hmm, let me think about this... Hmm, let me think about this... Hmm, let me think about this... Hmm, let me think about this... Hmm, let me think about this... Hmm, let me think about this... ",
+              "token_count": 360
+            },
+            {
+              "step_type": "search",
+              "content": "best novels of all time",
+              "token_count": 5
+            },
+            {
+              "step_type": "observation",
+              "content": "Top 100 novels include To Kill a Mockingbird, Pride and Prejudice...",
+              "token_count": 11
+            }
+          ],
+          "final_answer": null,
+          "is_correct": false
+        },
+        {
+          "traj_id": "q000_t04",
+          "steps": [
+            {
+              "step_type": "think",
+              "content": "Let me search for specific information about Who wrote the novel '1984' and in what year was it...",
+              "token_count": 69
+            },
+            {
+              "step_type": "search",
+              "content": "1984 novel author",
+              "token_count": 3
+            },
+            {
+              "step_type": "observation",
+              "content": "1984 is a dystopian novel by English author George Orwell, published in 1949.",
+              "token_count": 13
+            },
+            {
+              "step_type": "think",
+              "content": "Based on the search results, I can now answer the question.",
+              "token_count": 15
+            },
+            {
+              "step_type": "answer",
+              "content": "George Orwell",
+              "token_count": 2
+            }
+          ],
+          "final_answer": "George Orwell",
+          "is_correct": true
+        },
+        {
+          "traj_id": "q000_t05",
+          "steps": [
+            {
+              "step_type": "think",
+              "content": "I should look up some information. Round 1.",
+              "token_count": 156
+            },
+            {
+              "step_type": "search",
+              "content": "1984 novel author",
+              "token_count": 3
+            },
+            {
+              "step_type": "observation",
+              "content": "1984 is a dystopian novel by English author George Orwell, published in 1949.",
+              "token_count": 13
+            },
+            {
+              "step_type": "think",
+              "content": "I should look up some information. Round 2.",
+              "token_count": 85
+            },
+            {
+              "step_type": "search",
+              "content": "1984 publication year George Orwell",
+              "token_count": 5
+            },
+            {
+              "step_type": "observation",
+              "content": "George Orwell wrote 1984, which was published on 8 June 1949 by Secker & Warburg.",
+              "token_count": 15
+            },
+            {
+              "step_type": "think",
+              "content": "Based on the search results, I can now answer the question.",
+              "token_count": 15
+            },
+            {
+              "step_type": "answer",
+              "content": "George Orwell",
+              "token_count": 2
+            }
+          ],
+          "final_answer": "George Orwell",
+          "is_correct": true
+        },
+        {
+          "traj_id": "q000_t06",
+          "steps": [
+            {
+              "step_type": "think",
+              "content": "Hmm, let me think about this... Hmm, let me think about this... Hmm, let me think about this... Hmm, let me think about this... Hmm, let me think about this... Hmm, let me think about this... Hmm, let me think about this... Hmm, let me think about this... ",
+              "token_count": 368
+            },
+            {
+              "step_type": "search",
+              "content": "best novels of all time",
+              "token_count": 5
+            },
+            {
+              "step_type": "observation",
+              "content": "Top 100 novels include To Kill a Mockingbird, Pride and Prejudice...",
+              "token_count": 11
+            },
+            {
+              "step_type": "think",
+              "content": "Based on the search results, I can now answer the question.",
+              "token_count": 15
+            },
+            {
+              "step_type": "answer",
+              "content": "Ray Bradbury",
+              "token_count": 2
+            }
+          ],
+          "final_answer": "Ray Bradbury",
+          "is_correct": false
+        },
+        {
+          "traj_id": "q000_t07",
+          "steps": [
+            {
+              "step_type": "think",
+              "content": "Hmm, let me think about this... Hmm, let me think about this... Hmm, let me think about this... Hmm, let me think about this... Hmm, let me think about this... Hmm, let me think about this... ",
+              "token_count": 358
+            },
+            {
+              "step_type": "search",
+              "content": "best novels of all time",
+              "token_count": 5
+            },
+            {
+              "step_type": "observation",
+              "content": "Top 100 novels include To Kill a Mockingbird, Pride and Prejudice...",
+              "token_count": 11
+            },
+            {
+              "step_type": "think",
+              "content": "Hmm, let me think about this... Hmm, let me think about this... Hmm, let me think about this... Hmm, let me think about this... Hmm, let me think about this... Hmm, let me think about this... ",
+              "token_count": 254
+            },
+            {
+              "step_type": "search",
+              "content": "dystopian fiction list",
+              "token_count": 3
+            },
+            {
+              "step_type": "observation",
+              "content": "Dystopian fiction is a genre of speculative fiction...",
+              "token_count": 8
+            }
+          ],
+          "final_answer": null,
+          "is_correct": false
+        },
+        {
+          "traj_id": "q000_t08",
+          "steps": [
+            {
+              "step_type": "think",
+              "content": "Let me search for specific information about Who wrote the novel '1984' and in what year was it...",
+              "token_count": 67
+            },
+            {
+              "step_type": "search",
+              "content": "1984 novel author",
+              "token_count": 3
+            },
+            {
+              "step_type": "observation",
+              "content": "1984 is a dystopian novel by English author George Orwell, published in 1949.",
+              "token_count": 13
+            },
+            {
+              "step_type": "think",
+              "content": "Based on the search results, I can now answer the question.",
+              "token_count": 15
+            },
+            {
+              "step_type": "answer",
+              "content": "George Orwell",
+              "token_count": 2
+            }
+          ],
+          "final_answer": "George Orwell",
+          "is_correct": true
+        },
+        {
+          "traj_id": "q000_t09",
+          "steps": [
+            {
+              "step_type": "think",
+              "content": "I should look up some information. Round 1.",
+              "token_count": 54
+            },
+            {
+              "step_type": "search",
+              "content": "1984 novel author",
+              "token_count": 3
+            },
+            {
+              "step_type": "observation",
+              "content": "Top 100 novels include To Kill a Mockingbird, Pride and Prejudice...",
+              "token_count": 11
+            },
+            {
+              "step_type": "think",
+              "content": "Based on the search results, I can now answer the question.",
+              "token_count": 15
+            },
+            {
+              "step_type": "answer",
+              "content": "Ray Bradbury",
+              "token_count": 2
+            }
+          ],
+          "final_answer": "Ray Bradbury",
+          "is_correct": false
+        },
+        {
+          "traj_id": "q000_t10",
+          "steps": [
+            {
+              "step_type": "think",
+              "content": "Hmm, let me think about this... Hmm, let me think about this... Hmm, let me think about this... Hmm, let me think about this... ",
+              "token_count": 319
+            },
+            {
+              "step_type": "search",
+              "content": "best novels of all time",
+              "token_count": 5
+            },
+            {
+              "step_type": "observation",
+              "content": "Top 100 novels include To Kill a Mockingbird, Pride and Prejudice...",
+              "token_count": 11
+            },
+            {
+              "step_type": "think",
+              "content": "Hmm, let me think about this... Hmm, let me think about this... Hmm, let me think about this... Hmm, let me think about this... Hmm, let me think about this... Hmm, let me think about this... ",
+              "token_count": 270
+            },
+            {
+              "step_type": "search",
+              "content": "dystopian fiction list",
+              "token_count": 3
+            },
+            {
+              "step_type": "observation",
+              "content": "Dystopian fiction is a genre of speculative fiction...",
+              "token_count": 8
+            },
+            {
+              "step_type": "think",
+              "content": "Hmm, let me think about this... Hmm, let me think about this... Hmm, let me think about this... Hmm, let me think about this... Hmm, let me think about this... Hmm, let me think about this... Hmm, let me think about this... Hmm, let me think about this... Hmm, let me think about this... Hmm, let me think about this... ",
+              "token_count": 337
+            },
+            {
+              "step_type": "search",
+              "content": "dystopian fiction list",
+              "token_count": 3
+            },
+            {
+              "step_type": "observation",
+              "content": "Dystopian fiction is a genre of speculative fiction...",
+              "token_count": 8
+            },
+            {
+              "step_type": "think",
+              "content": "Based on the search results, I can now answer the question.",
+              "token_count": 15
+            },
+            {
+              "step_type": "answer",
+              "content": "Aldous Huxley",
+              "token_count": 2
+            }
+          ],
+          "final_answer": "Aldous Huxley",
+          "is_correct": false
+        },
+        {
+          "traj_id": "q000_t11",
+          "steps": [
+            {
+              "step_type": "think",
+              "content": "Hmm, let me think about this... Hmm, let me think about this... Hmm, let me think about this... Hmm, let me think about this... Hmm, let me think about this... Hmm, let me think about this... Hmm, let me think about this... Hmm, let me think about this... ",
+              "token_count": 402
+            },
+            {
+              "step_type": "search",
+              "content": "best novels of all time",
+              "token_count": 5
+            },
+            {
+              "step_type": "observation",
+              "content": "Top 100 novels include To Kill a Mockingbird, Pride and Prejudice...",
+              "token_count": 11
+            }
+          ],
+          "final_answer": null,
+          "is_correct": false
+        },
+        {
+          "traj_id": "q000_t12",
+          "steps": [
+            {
+              "step_type": "think",
+              "content": "Let me search for specific information about Who wrote the novel '1984' and in what year was it...",
+              "token_count": 73
+            },
+            {
+              "step_type": "search",
+              "content": "1984 novel author",
+              "token_count": 3
+            },
+            {
+              "step_type": "observation",
+              "content": "1984 is a dystopian novel by English author George Orwell, published in 1949.",
+              "token_count": 13
+            },
+            {
+              "step_type": "think",
+              "content": "Let me search for specific information about Who wrote the novel '1984' and in what year was it...",
+              "token_count": 60
+            },
+            {
+              "step_type": "search",
+              "content": "1984 publication year George Orwell",
+              "token_count": 5
+            },
+            {
+              "step_type": "observation",
+              "content": "George Orwell wrote 1984, which was published on 8 June 1949 by Secker & Warburg.",
+              "token_count": 15
+            },
+            {
+              "step_type": "think",
+              "content": "Let me search for specific information about Who wrote the novel '1984' and in what year was it...",
+              "token_count": 29
+            },
+            {
+              "step_type": "search",
+              "content": "dystopian fiction list",
+              "token_count": 3
+            },
+            {
+              "step_type": "observation",
+              "content": "Dystopian fiction is a genre of speculative fiction...",
+              "token_count": 8
+            },
+            {
+              "step_type": "think",
+              "content": "Based on the search results, I can now answer the question.",
+              "token_count": 15
+            },
+            {
+              "step_type": "answer",
+              "content": "George Orwell",
+              "token_count": 2
+            }
+          ],
+          "final_answer": "George Orwell",
+          "is_correct": true
+        },
+        {
+          "traj_id": "q000_t13",
+          "steps": [
+            {
+              "step_type": "think",
+              "content": "I should look up some information. Round 1.",
+              "token_count": 149
+            },
+            {
+              "step_type": "search",
+              "content": "1984 novel author",
+              "token_count": 3
+            },
+            {
+              "step_type": "observation",
+              "content": "1984 is a dystopian novel by English author George Orwell, published in 1949.",
+              "token_count": 13
+            },
+            {
+              "step_type": "think",
+              "content": "I should look up some information. Round 2.",
+              "token_count": 169
+            },
+            {
+              "step_type": "search",
+              "content": "1984 publication year George Orwell",
+              "token_count": 5
+            },
+            {
+              "step_type": "observation",
+              "content": "George Orwell wrote 1984, which was published on 8 June 1949 by Secker & Warburg.",
+              "token_count": 15
+            },
+            {
+              "step_type": "think",
+              "content": "Based on the search results, I can now answer the question.",
+              "token_count": 15
+            },
+            {
+              "step_type": "answer",
+              "content": "Aldous Huxley",
+              "token_count": 2
+            }
+          ],
+          "final_answer": "Aldous Huxley",
+          "is_correct": false
+        },
+        {
+          "traj_id": "q000_t14",
+          "steps": [
+            {
+              "step_type": "think",
+              "content": "Hmm, let me think about this... Hmm, let me think about this... Hmm, let me think about this... Hmm, let me think about this... Hmm, let me think about this... Hmm, let me think about this... ",
+              "token_count": 447
+            },
+            {
+              "step_type": "search",
+              "content": "best novels of all time",
+              "token_count": 5
+            },
+            {
+              "step_type": "observation",
+              "content": "Top 100 novels include To Kill a Mockingbird, Pride and Prejudice...",
+              "token_count": 11
+            },
+            {
+              "step_type": "think",
+              "content": "Hmm, let me think about this... Hmm, let me think about this... Hmm, let me think about this... Hmm, let me think about this... ",
+              "token_count": 200
+            },
+            {
+              "step_type": "search",
+              "content": "dystopian fiction list",
+              "token_count": 3
+            },
+            {
+              "step_type": "observation",
+              "content": "Dystopian fiction is a genre of speculative fiction...",
+              "token_count": 8
+            },
+            {
+              "step_type": "think",
+              "content": "Based on the search results, I can now answer the question.",
+              "token_count": 15
+            },
+            {
+              "step_type": "answer",
+              "content": "Aldous Huxley",
+              "token_count": 2
+            }
+          ],
+          "final_answer": "Aldous Huxley",
+          "is_correct": false
+        },
+        {
+          "traj_id": "q000_t15",
+          "steps": [
+            {
+              "step_type": "think",
+              "content": "Hmm, let me think about this... Hmm, let me think about this... Hmm, let me think about this... Hmm, let me think about this... Hmm, let me think about this... ",
+              "token_count": 374
+            },
+            {
+              "step_type": "search",
+              "content": "best novels of all time",
+              "token_count": 5
+            },
+            {
+              "step_type": "observation",
+              "content": "Top 100 novels include To Kill a Mockingbird, Pride and Prejudice...",
+              "token_count": 11
+            }
+          ],
+          "final_answer": null,
+          "is_correct": false
+        }
+      ]
+    },
+    {
+      "group_id": "q001",
+      "question": "What is the capital of Australia and what is its population?",
+      "ground_truth": "Canberra",
+      "trajectories": [
+        {
+          "traj_id": "q001_t00",
+          "steps": [
+            {
+              "step_type": "think",
+              "content": "Let me search for specific information about What is the capital of Australia and what is its p...",
+              "token_count": 35
+            },
+            {
+              "step_type": "search",
+              "content": "capital of Australia",
+              "token_count": 3
+            },
+            {
+              "step_type": "observation",
+              "content": "Canberra is the capital city of Australia with a population of approximately 467,000.",
+              "token_count": 13
+            },
+            {
+              "step_type": "think",
+              "content": "Let me search for specific information about What is the capital of Australia and what is its p...",
+              "token_count": 42
+            },
+            {
+              "step_type": "search",
+              "content": "Canberra population",
+              "token_count": 2
+            },
+            {
+              "step_type": "observation",
+              "content": "The capital of Australia is Canberra, located in the Australian Capital Territory.",
+              "token_count": 12
+            },
+            {
+              "step_type": "think",
+              "content": "Let me search for specific information about What is the capital of Australia and what is its p...",
+              "token_count": 34
+            },
+            {
+              "step_type": "search",
+              "content": "Sydney facts",
+              "token_count": 2
+            },
+            {
+              "step_type": "observation",
+              "content": "Melbourne is known for its culture and sports events...",
+              "token_count": 9
+            },
+            {
+              "step_type": "think",
+              "content": "Based on the search results, I can now answer the question.",
+              "token_count": 15
+            },
+            {
+              "step_type": "answer",
+              "content": "Canberra",
+              "token_count": 1
+            }
+          ],
+          "final_answer": "Canberra",
+          "is_correct": true
+        },
+        {
+          "traj_id": "q001_t01",
+          "steps": [
+            {
+              "step_type": "think",
+              "content": "I should look up some information. Round 1.",
+              "token_count": 100
+            },
+            {
+              "step_type": "search",
+              "content": "capital of Australia",
+              "token_count": 3
+            },
+            {
+              "step_type": "observation",
+              "content": "Sydney is the largest city in Australia with a population of 5.3 million.",
+              "token_count": 13
+            },
+            {
+              "step_type": "think",
+              "content": "Based on the search results, I can now answer the question.",
+              "token_count": 15
+            },
+            {
+              "step_type": "answer",
+              "content": "Canberra",
+              "token_count": 1
+            }
+          ],
+          "final_answer": "Canberra",
+          "is_correct": true
+        },
+        {
+          "traj_id": "q001_t02",
+          "steps": [
+            {
+              "step_type": "think",
+              "content": "Hmm, let me think about this... Hmm, let me think about this... Hmm, let me think about this... Hmm, let me think about this... Hmm, let me think about this... Hmm, let me think about this... Hmm, let me think about this... Hmm, let me think about this... Hmm, let me think about this... Hmm, let me think about this... ",
+              "token_count": 418
+            },
+            {
+              "step_type": "search",
+              "content": "largest city Australia",
+              "token_count": 3
+            },
+            {
+              "step_type": "observation",
+              "content": "Sydney is the largest city in Australia with a population of 5.3 million.",
+              "token_count": 13
+            },
+            {
+              "step_type": "think",
+              "content": "Hmm, let me think about this... Hmm, let me think about this... Hmm, let me think about this... Hmm, let me think about this... Hmm, let me think about this... Hmm, let me think about this... Hmm, let me think about this... Hmm, let me think about this... Hmm, let me think about this... ",
+              "token_count": 489
+            },
+            {
+              "step_type": "search",
+              "content": "Sydney facts",
+              "token_count": 2
+            },
+            {
+              "step_type": "observation",
+              "content": "Melbourne is known for its culture and sports events...",
+              "token_count": 9
+            },
+            {
+              "step_type": "think",
+              "content": "Based on the search results, I can now answer the question.",
+              "token_count": 15
+            },
+            {
+              "step_type": "answer",
+              "content": "Melbourne",
+              "token_count": 1
+            }
+          ],
+          "final_answer": "Melbourne",
+          "is_correct": false
+        },
+        {
+          "traj_id": "q001_t03",
+          "steps": [
+            {
+              "step_type": "think",
+              "content": "Hmm, let me think about this... Hmm, let me think about this... Hmm, let me think about this... Hmm, let me think about this... ",
+              "token_count": 304
+            },
+            {
+              "step_type": "search",
+              "content": "largest city Australia",
+              "token_count": 3
+            },
+            {
+              "step_type": "observation",
+              "content": "Sydney is the largest city in Australia with a population of 5.3 million.",
+              "token_count": 13
+            }
+          ],
+          "final_answer": null,
+          "is_correct": false
+        },
+        {
+          "traj_id": "q001_t04",
+          "steps": [
+            {
+              "step_type": "think",
+              "content": "Let me search for specific information about What is the capital of Australia and what is its p...",
+              "token_count": 37
+            },
+            {
+              "step_type": "search",
+              "content": "capital of Australia",
+              "token_count": 3
+            },
+            {
+              "step_type": "observation",
+              "content": "Canberra is the capital city of Australia with a population of approximately 467,000.",
+              "token_count": 13
+            },
+            {
+              "step_type": "think",
+              "content": "Let me search for specific information about What is the capital of Australia and what is its p...",
+              "token_count": 28
+            },
+            {
+              "step_type": "search",
+              "content": "Canberra population",
+              "token_count": 2
+            },
+            {
+              "step_type": "observation",
+              "content": "The capital of Australia is Canberra, located in the Australian Capital Territory.",
+              "token_count": 12
+            },
+            {
+              "step_type": "think",
+              "content": "Based on the search results, I can now answer the question.",
+              "token_count": 15
+            },
+            {
+              "step_type": "answer",
+              "content": "Canberra",
+              "token_count": 1
+            }
+          ],
+          "final_answer": "Canberra",
+          "is_correct": true
+        },
+        {
+          "traj_id": "q001_t05",
+          "steps": [
+            {
+              "step_type": "think",
+              "content": "I should look up some information. Round 1.",
+              "token_count": 114
+            },
+            {
+              "step_type": "search",
+              "content": "capital of Australia",
+              "token_count": 3
+            },
+            {
+              "step_type": "observation",
+              "content": "Canberra is the capital city of Australia with a population of approximately 467,000.",
+              "token_count": 13
+            },
+            {
+              "step_type": "think",
+              "content": "I should look up some information. Round 2.",
+              "token_count": 100
+            },
+            {
+              "step_type": "search",
+              "content": "Canberra population",
+              "token_count": 2
+            },
+            {
+              "step_type": "observation",
+              "content": "Melbourne is known for its culture and sports events...",
+              "token_count": 9
+            },
+            {
+              "step_type": "think",
+              "content": "I should look up some information. Round 3.",
+              "token_count": 107
+            },
+            {
+              "step_type": "search",
+              "content": "Sydney facts",
+              "token_count": 2
+            },
+            {
+              "step_type": "observation",
+              "content": "Melbourne is known for its culture and sports events...",
+              "token_count": 9
+            },
+            {
+              "step_type": "think",
+              "content": "Based on the search results, I can now answer the question.",
+              "token_count": 15
+            },
+            {
+              "step_type": "answer",
+              "content": "Canberra",
+              "token_count": 1
+            }
+          ],
+          "final_answer": "Canberra",
+          "is_correct": true
+        },
+        {
+          "traj_id": "q001_t06",
+          "steps": [
+            {
+              "step_type": "think",
+              "content": "Hmm, let me think about this... Hmm, let me think about this... Hmm, let me think about this... ",
+              "token_count": 446
+            },
+            {
+              "step_type": "search",
+              "content": "largest city Australia",
+              "token_count": 3
+            },
+            {
+              "step_type": "observation",
+              "content": "Sydney is the largest city in Australia with a population of 5.3 million.",
+              "token_count": 13
+            },
+            {
+              "step_type": "think",
+              "content": "Hmm, let me think about this... Hmm, let me think about this... Hmm, let me think about this... Hmm, let me think about this... Hmm, let me think about this... Hmm, let me think about this... Hmm, let me think about this... Hmm, let me think about this... Hmm, let me think about this... ",
+              "token_count": 474
+            },
+            {
+              "step_type": "search",
+              "content": "Sydney facts",
+              "token_count": 2
+            },
+            {
+              "step_type": "observation",
+              "content": "Melbourne is known for its culture and sports events...",
+              "token_count": 9
+            },
+            {
+              "step_type": "think",
+              "content": "Hmm, let me think about this... Hmm, let me think about this... Hmm, let me think about this... Hmm, let me think about this... ",
+              "token_count": 210
+            },
+            {
+              "step_type": "search",
+              "content": "Sydney facts",
+              "token_count": 2
+            },
+            {
+              "step_type": "observation",
+              "content": "Melbourne is known for its culture and sports events...",
+              "token_count": 9
+            },
+            {
+              "step_type": "think",
+              "content": "Based on the search results, I can now answer the question.",
+              "token_count": 15
+            },
+            {
+              "step_type": "answer",
+              "content": "Sydney",
+              "token_count": 1
+            }
+          ],
+          "final_answer": "Sydney",
+          "is_correct": false
+        },
+        {
+          "traj_id": "q001_t07",
+          "steps": [
+            {
+              "step_type": "think",
+              "content": "Hmm, let me think about this... Hmm, let me think about this... Hmm, let me think about this... Hmm, let me think about this... Hmm, let me think about this... ",
+              "token_count": 257
+            },
+            {
+              "step_type": "search",
+              "content": "largest city Australia",
+              "token_count": 3
+            },
+            {
+              "step_type": "observation",
+              "content": "Sydney is the largest city in Australia with a population of 5.3 million.",
+              "token_count": 13
+            }
+          ],
+          "final_answer": null,
+          "is_correct": false
+        },
+        {
+          "traj_id": "q001_t08",
+          "steps": [
+            {
+              "step_type": "think",
+              "content": "Let me search for specific information about What is the capital of Australia and what is its p...",
+              "token_count": 59
+            },
+            {
+              "step_type": "search",
+              "content": "capital of Australia",
+              "token_count": 3
+            },
+            {
+              "step_type": "observation",
+              "content": "Canberra is the capital city of Australia with a population of approximately 467,000.",
+              "token_count": 13
+            },
+            {
+              "step_type": "think",
+              "content": "Let me search for specific information about What is the capital of Australia and what is its p...",
+              "token_count": 79
+            },
+            {
+              "step_type": "search",
+              "content": "Canberra population",
+              "token_count": 2
+            },
+            {
+              "step_type": "observation",
+              "content": "The capital of Australia is Canberra, located in the Australian Capital Territory.",
+              "token_count": 12
+            },
+            {
+              "step_type": "think",
+              "content": "Let me search for specific information about What is the capital of Australia and what is its p...",
+              "token_count": 25
+            },
+            {
+              "step_type": "search",
+              "content": "Sydney facts",
+              "token_count": 2
+            },
+            {
+              "step_type": "observation",
+              "content": "Melbourne is known for its culture and sports events...",
+              "token_count": 9
+            },
+            {
+              "step_type": "think",
+              "content": "Based on the search results, I can now answer the question.",
+              "token_count": 15
+            },
+            {
+              "step_type": "answer",
+              "content": "Canberra",
+              "token_count": 1
+            }
+          ],
+          "final_answer": "Canberra",
+          "is_correct": true
+        },
+        {
+          "traj_id": "q001_t09",
+          "steps": [
+            {
+              "step_type": "think",
+              "content": "I should look up some information. Round 1.",
+              "token_count": 94
+            },
+            {
+              "step_type": "search",
+              "content": "largest city Australia",
+              "token_count": 3
+            },
+            {
+              "step_type": "observation",
+              "content": "Canberra is the capital city of Australia with a population of approximately 467,000.",
+              "token_count": 13
+            },
+            {
+              "step_type": "think",
+              "content": "I should look up some information. Round 2.",
+              "token_count": 92
+            },
+            {
+              "step_type": "search",
+              "content": "Sydney facts",
+              "token_count": 2
+            },
+            {
+              "step_type": "observation",
+              "content": "Melbourne is known for its culture and sports events...",
+              "token_count": 9
+            },
+            {
+              "step_type": "think",
+              "content": "I should look up some information. Round 3.",
+              "token_count": 76
+            },
+            {
+              "step_type": "search",
+              "content": "Sydney facts",
+              "token_count": 2
+            },
+            {
+              "step_type": "observation",
+              "content": "Melbourne is known for its culture and sports events...",
+              "token_count": 9
+            },
+            {
+              "step_type": "think",
+              "content": "Based on the search results, I can now answer the question.",
+              "token_count": 15
+            },
+            {
+              "step_type": "answer",
+              "content": "Sydney",
+              "token_count": 1
+            }
+          ],
+          "final_answer": "Sydney",
+          "is_correct": false
+        },
+        {
+          "traj_id": "q001_t10",
+          "steps": [
+            {
+              "step_type": "think",
+              "content": "Hmm, let me think about this... Hmm, let me think about this... Hmm, let me think about this... Hmm, let me think about this... ",
+              "token_count": 436
+            },
+            {
+              "step_type": "search",
+              "content": "largest city Australia",
+              "token_count": 3
+            },
+            {
+              "step_type": "observation",
+              "content": "Sydney is the largest city in Australia with a population of 5.3 million.",
+              "token_count": 13
+            },
+            {
+              "step_type": "think",
+              "content": "Hmm, let me think about this... Hmm, let me think about this... Hmm, let me think about this... Hmm, let me think about this... Hmm, let me think about this... ",
+              "token_count": 428
+            },
+            {
+              "step_type": "search",
+              "content": "Sydney facts",
+              "token_count": 2
+            },
+            {
+              "step_type": "observation",
+              "content": "Melbourne is known for its culture and sports events...",
+              "token_count": 9
+            },
+            {
+              "step_type": "think",
+              "content": "Hmm, let me think about this... Hmm, let me think about this... Hmm, let me think about this... Hmm, let me think about this... Hmm, let me think about this... Hmm, let me think about this... Hmm, let me think about this... Hmm, let me think about this... ",
+              "token_count": 150
+            },
+            {
+              "step_type": "search",
+              "content": "Sydney facts",
+              "token_count": 2
+            },
+            {
+              "step_type": "observation",
+              "content": "Melbourne is known for its culture and sports events...",
+              "token_count": 9
+            },
+            {
+              "step_type": "think",
+              "content": "Based on the search results, I can now answer the question.",
+              "token_count": 15
+            },
+            {
+              "step_type": "answer",
+              "content": "Sydney",
+              "token_count": 1
+            }
+          ],
+          "final_answer": "Sydney",
+          "is_correct": false
+        },
+        {
+          "traj_id": "q001_t11",
+          "steps": [
+            {
+              "step_type": "think",
+              "content": "Hmm, let me think about this... Hmm, let me think about this... Hmm, let me think about this... ",
+              "token_count": 243
+            },
+            {
+              "step_type": "search",
+              "content": "largest city Australia",
+              "token_count": 3
+            },
+            {
+              "step_type": "observation",
+              "content": "Sydney is the largest city in Australia with a population of 5.3 million.",
+              "token_count": 13
+            },
+            {
+              "step_type": "think",
+              "content": "Hmm, let me think about this... Hmm, let me think about this... Hmm, let me think about this... ",
+              "token_count": 203
+            },
+            {
+              "step_type": "search",
+              "content": "Sydney facts",
+              "token_count": 2
+            },
+            {
+              "step_type": "observation",
+              "content": "Melbourne is known for its culture and sports events...",
+              "token_count": 9
+            }
+          ],
+          "final_answer": null,
+          "is_correct": false
+        },
+        {
+          "traj_id": "q001_t12",
+          "steps": [
+            {
+              "step_type": "think",
+              "content": "Let me search for specific information about What is the capital of Australia and what is its p...",
+              "token_count": 74
+            },
+            {
+              "step_type": "search",
+              "content": "capital of Australia",
+              "token_count": 3
+            },
+            {
+              "step_type": "observation",
+              "content": "Canberra is the capital city of Australia with a population of approximately 467,000.",
+              "token_count": 13
+            },
+            {
+              "step_type": "think",
+              "content": "Let me search for specific information about What is the capital of Australia and what is its p...",
+              "token_count": 59
+            },
+            {
+              "step_type": "search",
+              "content": "Canberra population",
+              "token_count": 2
+            },
+            {
+              "step_type": "observation",
+              "content": "The capital of Australia is Canberra, located in the Australian Capital Territory.",
+              "token_count": 12
+            },
+            {
+              "step_type": "think",
+              "content": "Let me search for specific information about What is the capital of Australia and what is its p...",
+              "token_count": 63
+            },
+            {
+              "step_type": "search",
+              "content": "Sydney facts",
+              "token_count": 2
+            },
+            {
+              "step_type": "observation",
+              "content": "Melbourne is known for its culture and sports events...",
+              "token_count": 9
+            },
+            {
+              "step_type": "think",
+              "content": "Based on the search results, I can now answer the question.",
+              "token_count": 15
+            },
+            {
+              "step_type": "answer",
+              "content": "Canberra",
+              "token_count": 1
+            }
+          ],
+          "final_answer": "Canberra",
+          "is_correct": true
+        },
+        {
+          "traj_id": "q001_t13",
+          "steps": [
+            {
+              "step_type": "think",
+              "content": "I should look up some information. Round 1.",
+              "token_count": 103
+            },
+            {
+              "step_type": "search",
+              "content": "capital of Australia",
+              "token_count": 3
+            },
+            {
+              "step_type": "observation",
+              "content": "Canberra is the capital city of Australia with a population of approximately 467,000.",
+              "token_count": 13
+            },
+            {
+              "step_type": "think",
+              "content": "I should look up some information. Round 2.",
+              "token_count": 168
+            },
+            {
+              "step_type": "search",
+              "content": "Sydney facts",
+              "token_count": 2
+            },
+            {
+              "step_type": "observation",
+              "content": "The capital of Australia is Canberra, located in the Australian Capital Territory.",
+              "token_count": 12
+            },
+            {
+              "step_type": "think",
+              "content": "I should look up some information. Round 3.",
+              "token_count": 166
+            },
+            {
+              "step_type": "search",
+              "content": "Sydney facts",
+              "token_count": 2
+            },
+            {
+              "step_type": "observation",
+              "content": "Melbourne is known for its culture and sports events...",
+              "token_count": 9
+            },
+            {
+              "step_type": "think",
+              "content": "Based on the search results, I can now answer the question.",
+              "token_count": 15
+            },
+            {
+              "step_type": "answer",
+              "content": "Sydney",
+              "token_count": 1
+            }
+          ],
+          "final_answer": "Sydney",
+          "is_correct": false
+        },
+        {
+          "traj_id": "q001_t14",
+          "steps": [
+            {
+              "step_type": "think",
+              "content": "Hmm, let me think about this... Hmm, let me think about this... Hmm, let me think about this... Hmm, let me think about this... Hmm, let me think about this... Hmm, let me think about this... Hmm, let me think about this... Hmm, let me think about this... Hmm, let me think about this... Hmm, let me think about this... ",
+              "token_count": 364
+            },
+            {
+              "step_type": "search",
+              "content": "largest city Australia",
+              "token_count": 3
+            },
+            {
+              "step_type": "observation",
+              "content": "Sydney is the largest city in Australia with a population of 5.3 million.",
+              "token_count": 13
+            },
+            {
+              "step_type": "think",
+              "content": "Hmm, let me think about this... Hmm, let me think about this... Hmm, let me think about this... Hmm, let me think about this... Hmm, let me think about this... ",
+              "token_count": 257
+            },
+            {
+              "step_type": "search",
+              "content": "Sydney facts",
+              "token_count": 2
+            },
+            {
+              "step_type": "observation",
+              "content": "Melbourne is known for its culture and sports events...",
+              "token_count": 9
+            },
+            {
+              "step_type": "think",
+              "content": "Based on the search results, I can now answer the question.",
+              "token_count": 15
+            },
+            {
+              "step_type": "answer",
+              "content": "Sydney",
+              "token_count": 1
+            }
+          ],
+          "final_answer": "Sydney",
+          "is_correct": false
+        },
+        {
+          "traj_id": "q001_t15",
+          "steps": [
+            {
+              "step_type": "think",
+              "content": "Hmm, let me think about this... Hmm, let me think about this... Hmm, let me think about this... Hmm, let me think about this... Hmm, let me think about this... Hmm, let me think about this... Hmm, let me think about this... Hmm, let me think about this... Hmm, let me think about this... ",
+              "token_count": 250
+            },
+            {
+              "step_type": "search",
+              "content": "largest city Australia",
+              "token_count": 3
+            },
+            {
+              "step_type": "observation",
+              "content": "Sydney is the largest city in Australia with a population of 5.3 million.",
+              "token_count": 13
+            },
+            {
+              "step_type": "think",
+              "content": "Hmm, let me think about this... Hmm, let me think about this... Hmm, let me think about this... Hmm, let me think about this... Hmm, let me think about this... ",
+              "token_count": 332
+            },
+            {
+              "step_type": "search",
+              "content": "Sydney facts",
+              "token_count": 2
+            },
+            {
+              "step_type": "observation",
+              "content": "Melbourne is known for its culture and sports events...",
+              "token_count": 9
+            }
+          ],
+          "final_answer": null,
+          "is_correct": false
+        }
+      ]
+    },
+    {
+      "group_id": "q002",
+      "question": "Which company developed the Transformer architecture and in which paper was it introduced?",
+      "ground_truth": "Google|Attention Is All You Need",
+      "trajectories": [
+        {
+          "traj_id": "q002_t00",
+          "steps": [
+            {
+              "step_type": "think",
+              "content": "Let me search for specific information about Which company developed the Transformer architectu...",
+              "token_count": 63
+            },
+            {
+              "step_type": "search",
+              "content": "Transformer architecture paper",
+              "token_count": 3
+            },
+            {
+              "step_type": "observation",
+              "content": "The Transformer was introduced in 'Attention Is All You Need' by Vaswani et al. from Google Brain, published in 2017.",
+              "token_count": 20
+            },
+            {
+              "step_type": "think",
+              "content": "Let me search for specific information about Which company developed the Transformer architectu...",
+              "token_count": 20
+            },
+            {
+              "step_type": "search",
+              "content": "Attention Is All You Need authors",
+              "token_count": 6
+            },
+            {
+              "step_type": "observation",
+              "content": "Google researchers proposed the Transformer architecture in the landmark paper 'Attention Is All You Need'.",
+              "token_count": 15
+            },
+            {
+              "step_type": "think",
+              "content": "Based on the search results, I can now answer the question.",
+              "token_count": 15
+            },
+            {
+              "step_type": "answer",
+              "content": "Google",
+              "token_count": 1
+            }
+          ],
+          "final_answer": "Google",
+          "is_correct": true
+        },
+        {
+          "traj_id": "q002_t01",
+          "steps": [
+            {
+              "step_type": "think",
+              "content": "I should look up some information. Round 1.",
+              "token_count": 135
+            },
+            {
+              "step_type": "search",
+              "content": "Transformer architecture paper",
+              "token_count": 3
+            },
+            {
+              "step_type": "observation",
+              "content": "The Transformer was introduced in 'Attention Is All You Need' by Vaswani et al. from Google Brain, published in 2017.",
+              "token_count": 20
+            },
+            {
+              "step_type": "think",
+              "content": "Based on the search results, I can now answer the question.",
+              "token_count": 15
+            },
+            {
+              "step_type": "answer",
+              "content": "Facebook",
+              "token_count": 1
+            }
+          ],
+          "final_answer": "Facebook",
+          "is_correct": false
+        },
+        {
+          "traj_id": "q002_t02",
+          "steps": [
+            {
+              "step_type": "think",
+              "content": "Hmm, let me think about this... Hmm, let me think about this... Hmm, let me think about this... ",
+              "token_count": 259
+            },
+            {
+              "step_type": "search",
+              "content": "deep learning models",
+              "token_count": 3
+            },
+            {
+              "step_type": "observation",
+              "content": "Deep learning has revolutionized artificial intelligence...",
+              "token_count": 6
+            },
+            {
+              "step_type": "think",
+              "content": "Hmm, let me think about this... Hmm, let me think about this... Hmm, let me think about this... Hmm, let me think about this... Hmm, let me think about this... Hmm, let me think about this... Hmm, let me think about this... Hmm, let me think about this... Hmm, let me think about this... Hmm, let me think about this... ",
+              "token_count": 433
+            },
+            {
+              "step_type": "search",
+              "content": "neural network history",
+              "token_count": 3
+            },
+            {
+              "step_type": "observation",
+              "content": "Neural networks have a long history dating back to the 1940s...",
+              "token_count": 11
+            },
+            {
+              "step_type": "think",
+              "content": "Hmm, let me think about this... Hmm, let me think about this... Hmm, let me think about this... Hmm, let me think about this... Hmm, let me think about this... Hmm, let me think about this... Hmm, let me think about this... Hmm, let me think about this... Hmm, let me think about this... Hmm, let me think about this... ",
+              "token_count": 430
+            },
+            {
+              "step_type": "search",
+              "content": "neural network history",
+              "token_count": 3
+            },
+            {
+              "step_type": "observation",
+              "content": "Neural networks have a long history dating back to the 1940s...",
+              "token_count": 11
+            },
+            {
+              "step_type": "think",
+              "content": "Based on the search results, I can now answer the question.",
+              "token_count": 15
+            },
+            {
+              "step_type": "answer",
+              "content": "OpenAI",
+              "token_count": 1
+            }
+          ],
+          "final_answer": "OpenAI",
+          "is_correct": false
+        },
+        {
+          "traj_id": "q002_t03",
+          "steps": [
+            {
+              "step_type": "think",
+              "content": "Hmm, let me think about this... Hmm, let me think about this... Hmm, let me think about this... Hmm, let me think about this... Hmm, let me think about this... Hmm, let me think about this... Hmm, let me think about this... Hmm, let me think about this... ",
+              "token_count": 155
+            },
+            {
+              "step_type": "search",
+              "content": "deep learning models",
+              "token_count": 3
+            },
+            {
+              "step_type": "observation",
+              "content": "Deep learning has revolutionized artificial intelligence...",
+              "token_count": 6
+            },
+            {
+              "step_type": "think",
+              "content": "Hmm, let me think about this... Hmm, let me think about this... Hmm, let me think about this... Hmm, let me think about this... Hmm, let me think about this... Hmm, let me think about this... Hmm, let me think about this... Hmm, let me think about this... ",
+              "token_count": 433
+            },
+            {
+              "step_type": "search",
+              "content": "neural network history",
+              "token_count": 3
+            },
+            {
+              "step_type": "observation",
+              "content": "Neural networks have a long history dating back to the 1940s...",
+              "token_count": 11
+            }
+          ],
+          "final_answer": null,
+          "is_correct": false
+        },
+        {
+          "traj_id": "q002_t04",
+          "steps": [
+            {
+              "step_type": "think",
+              "content": "Let me search for specific information about Which company developed the Transformer architectu...",
+              "token_count": 62
+            },
+            {
+              "step_type": "search",
+              "content": "Transformer architecture paper",
+              "token_count": 3
+            },
+            {
+              "step_type": "observation",
+              "content": "The Transformer was introduced in 'Attention Is All You Need' by Vaswani et al. from Google Brain, published in 2017.",
+              "token_count": 20
+            },
+            {
+              "step_type": "think",
+              "content": "Let me search for specific information about Which company developed the Transformer architectu...",
+              "token_count": 66
+            },
+            {
+              "step_type": "search",
+              "content": "Attention Is All You Need authors",
+              "token_count": 6
+            },
+            {
+              "step_type": "observation",
+              "content": "Google researchers proposed the Transformer architecture in the landmark paper 'Attention Is All You Need'.",
+              "token_count": 15
+            },
+            {
+              "step_type": "think",
+              "content": "Based on the search results, I can now answer the question.",
+              "token_count": 15
+            },
+            {
+              "step_type": "answer",
+              "content": "Google",
+              "token_count": 1
+            }
+          ],
+          "final_answer": "Google",
+          "is_correct": true
+        },
+        {
+          "traj_id": "q002_t05",
+          "steps": [
+            {
+              "step_type": "think",
+              "content": "I should look up some information. Round 1.",
+              "token_count": 107
+            },
+            {
+              "step_type": "search",
+              "content": "Transformer architecture paper",
+              "token_count": 3
+            },
+            {
+              "step_type": "observation",
+              "content": "Deep learning has revolutionized artificial intelligence...",
+              "token_count": 6
+            },
+            {
+              "step_type": "think",
+              "content": "Based on the search results, I can now answer the question.",
+              "token_count": 15
+            },
+            {
+              "step_type": "answer",
+              "content": "Facebook",
+              "token_count": 1
+            }
+          ],
+          "final_answer": "Facebook",
+          "is_correct": false
+        },
+        {
+          "traj_id": "q002_t06",
+          "steps": [
+            {
+              "step_type": "think",
+              "content": "Hmm, let me think about this... Hmm, let me think about this... Hmm, let me think about this... Hmm, let me think about this... Hmm, let me think about this... ",
+              "token_count": 239
+            },
+            {
+              "step_type": "search",
+              "content": "deep learning models",
+              "token_count": 3
+            },
+            {
+              "step_type": "observation",
+              "content": "Deep learning has revolutionized artificial intelligence...",
+              "token_count": 6
+            },
+            {
+              "step_type": "think",
+              "content": "Based on the search results, I can now answer the question.",
+              "token_count": 15
+            },
+            {
+              "step_type": "answer",
+              "content": "OpenAI",
+              "token_count": 1
+            }
+          ],
+          "final_answer": "OpenAI",
+          "is_correct": false
+        },
+        {
+          "traj_id": "q002_t07",
+          "steps": [
+            {
+              "step_type": "think",
+              "content": "Hmm, let me think about this... Hmm, let me think about this... Hmm, let me think about this... Hmm, let me think about this... Hmm, let me think about this... Hmm, let me think about this... Hmm, let me think about this... ",
+              "token_count": 279
+            },
+            {
+              "step_type": "search",
+              "content": "deep learning models",
+              "token_count": 3
+            },
+            {
+              "step_type": "observation",
+              "content": "Deep learning has revolutionized artificial intelligence...",
+              "token_count": 6
+            },
+            {
+              "step_type": "think",
+              "content": "Hmm, let me think about this... Hmm, let me think about this... Hmm, let me think about this... Hmm, let me think about this... Hmm, let me think about this... Hmm, let me think about this... Hmm, let me think about this... Hmm, let me think about this... Hmm, let me think about this... Hmm, let me think about this... ",
+              "token_count": 232
+            },
+            {
+              "step_type": "search",
+              "content": "neural network history",
+              "token_count": 3
+            },
+            {
+              "step_type": "observation",
+              "content": "Neural networks have a long history dating back to the 1940s...",
+              "token_count": 11
+            }
+          ],
+          "final_answer": null,
+          "is_correct": false
+        },
+        {
+          "traj_id": "q002_t08",
+          "steps": [
+            {
+              "step_type": "think",
+              "content": "Let me search for specific information about Which company developed the Transformer architectu...",
+              "token_count": 73
+            },
+            {
+              "step_type": "search",
+              "content": "Transformer architecture paper",
+              "token_count": 3
+            },
+            {
+              "step_type": "observation",
+              "content": "The Transformer was introduced in 'Attention Is All You Need' by Vaswani et al. from Google Brain, published in 2017.",
+              "token_count": 20
+            },
+            {
+              "step_type": "think",
+              "content": "Let me search for specific information about Which company developed the Transformer architectu...",
+              "token_count": 49
+            },
+            {
+              "step_type": "search",
+              "content": "Attention Is All You Need authors",
+              "token_count": 6
+            },
+            {
+              "step_type": "observation",
+              "content": "Google researchers proposed the Transformer architecture in the landmark paper 'Attention Is All You Need'.",
+              "token_count": 15
+            },
+            {
+              "step_type": "think",
+              "content": "Based on the search results, I can now answer the question.",
+              "token_count": 15
+            },
+            {
+              "step_type": "answer",
+              "content": "Google",
+              "token_count": 1
+            }
+          ],
+          "final_answer": "Google",
+          "is_correct": true
+        },
+        {
+          "traj_id": "q002_t09",
+          "steps": [
+            {
+              "step_type": "think",
+              "content": "I should look up some information. Round 1.",
+              "token_count": 175
+            },
+            {
+              "step_type": "search",
+              "content": "Transformer architecture paper",
+              "token_count": 3
+            },
+            {
+              "step_type": "observation",
+              "content": "Deep learning has revolutionized artificial intelligence...",
+              "token_count": 6
+            },
+            {
+              "step_type": "think",
+              "content": "I should look up some information. Round 2.",
+              "token_count": 81
+            },
+            {
+              "step_type": "search",
+              "content": "neural network history",
+              "token_count": 3
+            },
+            {
+              "step_type": "observation",
+              "content": "Google researchers proposed the Transformer architecture in the landmark paper 'Attention Is All You Need'.",
+              "token_count": 15
+            },
+            {
+              "step_type": "think",
+              "content": "Based on the search results, I can now answer the question.",
+              "token_count": 15
+            },
+            {
+              "step_type": "answer",
+              "content": "OpenAI",
+              "token_count": 1
+            }
+          ],
+          "final_answer": "OpenAI",
+          "is_correct": false
+        },
+        {
+          "traj_id": "q002_t10",
+          "steps": [
+            {
+              "step_type": "think",
+              "content": "Hmm, let me think about this... Hmm, let me think about this... Hmm, let me think about this... Hmm, let me think about this... Hmm, let me think about this... Hmm, let me think about this... Hmm, let me think about this... Hmm, let me think about this... Hmm, let me think about this... ",
+              "token_count": 163
+            },
+            {
+              "step_type": "search",
+              "content": "deep learning models",
+              "token_count": 3
+            },
+            {
+              "step_type": "observation",
+              "content": "Deep learning has revolutionized artificial intelligence...",
+              "token_count": 6
+            },
+            {
+              "step_type": "think",
+              "content": "Based on the search results, I can now answer the question.",
+              "token_count": 15
+            },
+            {
+              "step_type": "answer",
+              "content": "Facebook",
+              "token_count": 1
+            }
+          ],
+          "final_answer": "Facebook",
+          "is_correct": false
+        },
+        {
+          "traj_id": "q002_t11",
+          "steps": [
+            {
+              "step_type": "think",
+              "content": "Hmm, let me think about this... Hmm, let me think about this... Hmm, let me think about this... Hmm, let me think about this... ",
+              "token_count": 312
+            },
+            {
+              "step_type": "search",
+              "content": "deep learning models",
+              "token_count": 3
+            },
+            {
+              "step_type": "observation",
+              "content": "Deep learning has revolutionized artificial intelligence...",
+              "token_count": 6
+            }
+          ],
+          "final_answer": null,
+          "is_correct": false
+        },
+        {
+          "traj_id": "q002_t12",
+          "steps": [
+            {
+              "step_type": "think",
+              "content": "Let me search for specific information about Which company developed the Transformer architectu...",
+              "token_count": 75
+            },
+            {
+              "step_type": "search",
+              "content": "Transformer architecture paper",
+              "token_count": 3
+            },
+            {
+              "step_type": "observation",
+              "content": "The Transformer was introduced in 'Attention Is All You Need' by Vaswani et al. from Google Brain, published in 2017.",
+              "token_count": 20
+            },
+            {
+              "step_type": "think",
+              "content": "Let me search for specific information about Which company developed the Transformer architectu...",
+              "token_count": 56
+            },
+            {
+              "step_type": "search",
+              "content": "Attention Is All You Need authors",
+              "token_count": 6
+            },
+            {
+              "step_type": "observation",
+              "content": "Google researchers proposed the Transformer architecture in the landmark paper 'Attention Is All You Need'.",
+              "token_count": 15
+            },
+            {
+              "step_type": "think",
+              "content": "Let me search for specific information about Which company developed the Transformer architectu...",
+              "token_count": 28
+            },
+            {
+              "step_type": "search",
+              "content": "neural network history",
+              "token_count": 3
+            },
+            {
+              "step_type": "observation",
+              "content": "Neural networks have a long history dating back to the 1940s...",
+              "token_count": 11
+            },
+            {
+              "step_type": "think",
+              "content": "Based on the search results, I can now answer the question.",
+              "token_count": 15
+            },
+            {
+              "step_type": "answer",
+              "content": "Google",
+              "token_count": 1
+            }
+          ],
+          "final_answer": "Google",
+          "is_correct": true
+        },
+        {
+          "traj_id": "q002_t13",
+          "steps": [
+            {
+              "step_type": "think",
+              "content": "I should look up some information. Round 1.",
+              "token_count": 195
+            },
+            {
+              "step_type": "search",
+              "content": "Transformer architecture paper",
+              "token_count": 3
+            },
+            {
+              "step_type": "observation",
+              "content": "The Transformer was introduced in 'Attention Is All You Need' by Vaswani et al. from Google Brain, published in 2017.",
+              "token_count": 20
+            },
+            {
+              "step_type": "think",
+              "content": "Based on the search results, I can now answer the question.",
+              "token_count": 15
+            },
+            {
+              "step_type": "answer",
+              "content": "Facebook",
+              "token_count": 1
+            }
+          ],
+          "final_answer": "Facebook",
+          "is_correct": false
+        },
+        {
+          "traj_id": "q002_t14",
+          "steps": [
+            {
+              "step_type": "think",
+              "content": "Hmm, let me think about this... Hmm, let me think about this... Hmm, let me think about this... Hmm, let me think about this... Hmm, let me think about this... ",
+              "token_count": 268
+            },
+            {
+              "step_type": "search",
+              "content": "deep learning models",
+              "token_count": 3
+            },
+            {
+              "step_type": "observation",
+              "content": "Deep learning has revolutionized artificial intelligence...",
+              "token_count": 6
+            },
+            {
+              "step_type": "think",
+              "content": "Hmm, let me think about this... Hmm, let me think about this... Hmm, let me think about this... ",
+              "token_count": 413
+            },
+            {
+              "step_type": "search",
+              "content": "neural network history",
+              "token_count": 3
+            },
+            {
+              "step_type": "observation",
+              "content": "Neural networks have a long history dating back to the 1940s...",
+              "token_count": 11
+            },
+            {
+              "step_type": "think",
+              "content": "Based on the search results, I can now answer the question.",
+              "token_count": 15
+            },
+            {
+              "step_type": "answer",
+              "content": "OpenAI",
+              "token_count": 1
+            }
+          ],
+          "final_answer": "OpenAI",
+          "is_correct": false
+        },
+        {
+          "traj_id": "q002_t15",
+          "steps": [
+            {
+              "step_type": "think",
+              "content": "Hmm, let me think about this... Hmm, let me think about this... Hmm, let me think about this... Hmm, let me think about this... Hmm, let me think about this... Hmm, let me think about this... Hmm, let me think about this... Hmm, let me think about this... Hmm, let me think about this... ",
+              "token_count": 424
+            },
+            {
+              "step_type": "search",
+              "content": "deep learning models",
+              "token_count": 3
+            },
+            {
+              "step_type": "observation",
+              "content": "Deep learning has revolutionized artificial intelligence...",
+              "token_count": 6
+            }
+          ],
+          "final_answer": null,
+          "is_correct": false
+        }
+      ]
+    },
+    {
+      "group_id": "q003",
+      "question": "What is the highest mountain in Africa and how tall is it?",
+      "ground_truth": "Mount Kilimanjaro|5895",
+      "trajectories": [
+        {
+          "traj_id": "q003_t00",
+          "steps": [
+            {
+              "step_type": "think",
+              "content": "Let me search for specific information about What is the highest mountain in Africa and how tal...",
+              "token_count": 46
+            },
+            {
+              "step_type": "search",
+              "content": "highest mountain Africa",
+              "token_count": 3
+            },
+            {
+              "step_type": "observation",
+              "content": "Mount Kilimanjaro in Tanzania is the highest mountain in Africa at 5,895 meters above sea level.",
+              "token_count": 16
+            },
+            {
+              "step_type": "think",
+              "content": "Let me search for specific information about What is the highest mountain in Africa and how tal...",
+              "token_count": 48
+            },
+            {
+              "step_type": "search",
+              "content": "Kilimanjaro height meters",
+              "token_count": 3
+            },
+            {
+              "step_type": "observation",
+              "content": "Kilimanjaro, standing at 5,895m, is Africa's tallest peak and the world's highest free-standing mountain.",
+              "token_count": 14
+            },
+            {
+              "step_type": "think",
+              "content": "Let me search for specific information about What is the highest mountain in Africa and how tal...",
+              "token_count": 56
+            },
+            {
+              "step_type": "search",
+              "content": "tallest mountains world",
+              "token_count": 3
+            },
+            {
+              "step_type": "observation",
+              "content": "The tallest mountains in the world are in the Himalayas...",
+              "token_count": 10
+            },
+            {
+              "step_type": "think",
+              "content": "Based on the search results, I can now answer the question.",
+              "token_count": 15
+            },
+            {
+              "step_type": "answer",
+              "content": "Mount Kilimanjaro",
+              "token_count": 2
+            }
+          ],
+          "final_answer": "Mount Kilimanjaro",
+          "is_correct": true
+        },
+        {
+          "traj_id": "q003_t01",
+          "steps": [
+            {
+              "step_type": "think",
+              "content": "I should look up some information. Round 1.",
+              "token_count": 113
+            },
+            {
+              "step_type": "search",
+              "content": "highest mountain Africa",
+              "token_count": 3
+            },
+            {
+              "step_type": "observation",
+              "content": "Mount Kilimanjaro in Tanzania is the highest mountain in Africa at 5,895 meters above sea level.",
+              "token_count": 16
+            },
+            {
+              "step_type": "think",
+              "content": "Based on the search results, I can now answer the question.",
+              "token_count": 15
+            },
+            {
+              "step_type": "answer",
+              "content": "Mount Elbrus",
+              "token_count": 2
+            }
+          ],
+          "final_answer": "Mount Elbrus",
+          "is_correct": false
+        },
+        {
+          "traj_id": "q003_t02",
+          "steps": [
+            {
+              "step_type": "think",
+              "content": "Hmm, let me think about this... Hmm, let me think about this... Hmm, let me think about this... Hmm, let me think about this... Hmm, let me think about this... Hmm, let me think about this... Hmm, let me think about this... Hmm, let me think about this... ",
+              "token_count": 380
+            },
+            {
+              "step_type": "search",
+              "content": "African geography",
+              "token_count": 2
+            },
+            {
+              "step_type": "observation",
+              "content": "Africa is the second-largest continent with diverse geography...",
+              "token_count": 8
+            },
+            {
+              "step_type": "think",
+              "content": "Hmm, let me think about this... Hmm, let me think about this... Hmm, let me think about this... Hmm, let me think about this... ",
+              "token_count": 357
+            },
+            {
+              "step_type": "search",
+              "content": "tallest mountains world",
+              "token_count": 3
+            },
+            {
+              "step_type": "observation",
+              "content": "The tallest mountains in the world are in the Himalayas...",
+              "token_count": 10
+            },
+            {
+              "step_type": "think",
+              "content": "Hmm, let me think about this... Hmm, let me think about this... Hmm, let me think about this... Hmm, let me think about this... Hmm, let me think about this... Hmm, let me think about this... Hmm, let me think about this... Hmm, let me think about this... Hmm, let me think about this... ",
+              "token_count": 294
+            },
+            {
+              "step_type": "search",
+              "content": "tallest mountains world",
+              "token_count": 3
+            },
+            {
+              "step_type": "observation",
+              "content": "The tallest mountains in the world are in the Himalayas...",
+              "token_count": 10
+            },
+            {
+              "step_type": "think",
+              "content": "Based on the search results, I can now answer the question.",
+              "token_count": 15
+            },
+            {
+              "step_type": "answer",
+              "content": "Mount Elbrus",
+              "token_count": 2
+            }
+          ],
+          "final_answer": "Mount Elbrus",
+          "is_correct": false
+        },
+        {
+          "traj_id": "q003_t03",
+          "steps": [
+            {
+              "step_type": "think",
+              "content": "Hmm, let me think about this... Hmm, let me think about this... Hmm, let me think about this... Hmm, let me think about this... Hmm, let me think about this... Hmm, let me think about this... ",
+              "token_count": 333
+            },
+            {
+              "step_type": "search",
+              "content": "African geography",
+              "token_count": 2
+            },
+            {
+              "step_type": "observation",
+              "content": "Africa is the second-largest continent with diverse geography...",
+              "token_count": 8
+            }
+          ],
+          "final_answer": null,
+          "is_correct": false
+        },
+        {
+          "traj_id": "q003_t04",
+          "steps": [
+            {
+              "step_type": "think",
+              "content": "Let me search for specific information about What is the highest mountain in Africa and how tal...",
+              "token_count": 46
+            },
+            {
+              "step_type": "search",
+              "content": "highest mountain Africa",
+              "token_count": 3
+            },
+            {
+              "step_type": "observation",
+              "content": "Mount Kilimanjaro in Tanzania is the highest mountain in Africa at 5,895 meters above sea level.",
+              "token_count": 16
+            },
+            {
+              "step_type": "think",
+              "content": "Based on the search results, I can now answer the question.",
+              "token_count": 15
+            },
+            {
+              "step_type": "answer",
+              "content": "Mount Kilimanjaro",
+              "token_count": 2
+            }
+          ],
+          "final_answer": "Mount Kilimanjaro",
+          "is_correct": true
+        },
+        {
+          "traj_id": "q003_t05",
+          "steps": [
+            {
+              "step_type": "think",
+              "content": "I should look up some information. Round 1.",
+              "token_count": 196
+            },
+            {
+              "step_type": "search",
+              "content": "African geography",
+              "token_count": 2
+            },
+            {
+              "step_type": "observation",
+              "content": "Mount Kilimanjaro in Tanzania is the highest mountain in Africa at 5,895 meters above sea level.",
+              "token_count": 16
+            },
+            {
+              "step_type": "think",
+              "content": "I should look up some information. Round 2.",
+              "token_count": 99
+            },
+            {
+              "step_type": "search",
+              "content": "Kilimanjaro height meters",
+              "token_count": 3
+            },
+            {
+              "step_type": "observation",
+              "content": "Kilimanjaro, standing at 5,895m, is Africa's tallest peak and the world's highest free-standing mountain.",
+              "token_count": 14
+            },
+            {
+              "step_type": "think",
+              "content": "Based on the search results, I can now answer the question.",
+              "token_count": 15
+            },
+            {
+              "step_type": "answer",
+              "content": "Mount Kilimanjaro",
+              "token_count": 2
+            }
+          ],
+          "final_answer": "Mount Kilimanjaro",
+          "is_correct": true
+        },
+        {
+          "traj_id": "q003_t06",
+          "steps": [
+            {
+              "step_type": "think",
+              "content": "Hmm, let me think about this... Hmm, let me think about this... Hmm, let me think about this... Hmm, let me think about this... Hmm, let me think about this... Hmm, let me think about this... ",
+              "token_count": 284
+            },
+            {
+              "step_type": "search",
+              "content": "African geography",
+              "token_count": 2
+            },
+            {
+              "step_type": "observation",
+              "content": "Africa is the second-largest continent with diverse geography...",
+              "token_count": 8
+            },
+            {
+              "step_type": "think",
+              "content": "Hmm, let me think about this... Hmm, let me think about this... Hmm, let me think about this... Hmm, let me think about this... Hmm, let me think about this... Hmm, let me think about this... Hmm, let me think about this... Hmm, let me think about this... Hmm, let me think about this... ",
+              "token_count": 415
+            },
+            {
+              "step_type": "search",
+              "content": "tallest mountains world",
+              "token_count": 3
+            },
+            {
+              "step_type": "observation",
+              "content": "The tallest mountains in the world are in the Himalayas...",
+              "token_count": 10
+            },
+            {
+              "step_type": "think",
+              "content": "Hmm, let me think about this... Hmm, let me think about this... Hmm, let me think about this... Hmm, let me think about this... Hmm, let me think about this... ",
+              "token_count": 484
+            },
+            {
+              "step_type": "search",
+              "content": "tallest mountains world",
+              "token_count": 3
+            },
+            {
+              "step_type": "observation",
+              "content": "The tallest mountains in the world are in the Himalayas...",
+              "token_count": 10
+            },
+            {
+              "step_type": "think",
+              "content": "Based on the search results, I can now answer the question.",
+              "token_count": 15
+            },
+            {
+              "step_type": "answer",
+              "content": "Mount Elbrus",
+              "token_count": 2
+            }
+          ],
+          "final_answer": "Mount Elbrus",
+          "is_correct": false
+        },
+        {
+          "traj_id": "q003_t07",
+          "steps": [
+            {
+              "step_type": "think",
+              "content": "Hmm, let me think about this... Hmm, let me think about this... Hmm, let me think about this... Hmm, let me think about this... Hmm, let me think about this... ",
+              "token_count": 197
+            },
+            {
+              "step_type": "search",
+              "content": "African geography",
+              "token_count": 2
+            },
+            {
+              "step_type": "observation",
+              "content": "Africa is the second-largest continent with diverse geography...",
+              "token_count": 8
+            },
+            {
+              "step_type": "think",
+              "content": "Hmm, let me think about this... Hmm, let me think about this... Hmm, let me think about this... Hmm, let me think about this... Hmm, let me think about this... Hmm, let me think about this... ",
+              "token_count": 387
+            },
+            {
+              "step_type": "search",
+              "content": "tallest mountains world",
+              "token_count": 3
+            },
+            {
+              "step_type": "observation",
+              "content": "The tallest mountains in the world are in the Himalayas...",
+              "token_count": 10
+            }
+          ],
+          "final_answer": null,
+          "is_correct": false
+        },
+        {
+          "traj_id": "q003_t08",
+          "steps": [
+            {
+              "step_type": "think",
+              "content": "Let me search for specific information about What is the highest mountain in Africa and how tal...",
+              "token_count": 37
+            },
+            {
+              "step_type": "search",
+              "content": "highest mountain Africa",
+              "token_count": 3
+            },
+            {
+              "step_type": "observation",
+              "content": "Mount Kilimanjaro in Tanzania is the highest mountain in Africa at 5,895 meters above sea level.",
+              "token_count": 16
+            },
+            {
+              "step_type": "think",
+              "content": "Let me search for specific information about What is the highest mountain in Africa and how tal...",
+              "token_count": 38
+            },
+            {
+              "step_type": "search",
+              "content": "Kilimanjaro height meters",
+              "token_count": 3
+            },
+            {
+              "step_type": "observation",
+              "content": "Kilimanjaro, standing at 5,895m, is Africa's tallest peak and the world's highest free-standing mountain.",
+              "token_count": 14
+            },
+            {
+              "step_type": "think",
+              "content": "Let me search for specific information about What is the highest mountain in Africa and how tal...",
+              "token_count": 35
+            },
+            {
+              "step_type": "search",
+              "content": "tallest mountains world",
+              "token_count": 3
+            },
+            {
+              "step_type": "observation",
+              "content": "The tallest mountains in the world are in the Himalayas...",
+              "token_count": 10
+            },
+            {
+              "step_type": "think",
+              "content": "Based on the search results, I can now answer the question.",
+              "token_count": 15
+            },
+            {
+              "step_type": "answer",
+              "content": "Mount Kilimanjaro",
+              "token_count": 2
+            }
+          ],
+          "final_answer": "Mount Kilimanjaro",
+          "is_correct": true
+        },
+        {
+          "traj_id": "q003_t09",
+          "steps": [
+            {
+              "step_type": "think",
+              "content": "I should look up some information. Round 1.",
+              "token_count": 182
+            },
+            {
+              "step_type": "search",
+              "content": "African geography",
+              "token_count": 2
+            },
+            {
+              "step_type": "observation",
+              "content": "Africa is the second-largest continent with diverse geography...",
+              "token_count": 8
+            },
+            {
+              "step_type": "think",
+              "content": "I should look up some information. Round 2.",
+              "token_count": 97
+            },
+            {
+              "step_type": "search",
+              "content": "Kilimanjaro height meters",
+              "token_count": 3
+            },
+            {
+              "step_type": "observation",
+              "content": "Kilimanjaro, standing at 5,895m, is Africa's tallest peak and the world's highest free-standing mountain.",
+              "token_count": 14
+            },
+            {
+              "step_type": "think",
+              "content": "I should look up some information. Round 3.",
+              "token_count": 172
+            },
+            {
+              "step_type": "search",
+              "content": "tallest mountains world",
+              "token_count": 3
+            },
+            {
+              "step_type": "observation",
+              "content": "The tallest mountains in the world are in the Himalayas...",
+              "token_count": 10
+            },
+            {
+              "step_type": "think",
+              "content": "Based on the search results, I can now answer the question.",
+              "token_count": 15
+            },
+            {
+              "step_type": "answer",
+              "content": "Mount Kenya",
+              "token_count": 2
+            }
+          ],
+          "final_answer": "Mount Kenya",
+          "is_correct": false
+        },
+        {
+          "traj_id": "q003_t10",
+          "steps": [
+            {
+              "step_type": "think",
+              "content": "Hmm, let me think about this... Hmm, let me think about this... Hmm, let me think about this... Hmm, let me think about this... Hmm, let me think about this... Hmm, let me think about this... Hmm, let me think about this... Hmm, let me think about this... Hmm, let me think about this... ",
+              "token_count": 182
+            },
+            {
+              "step_type": "search",
+              "content": "African geography",
+              "token_count": 2
+            },
+            {
+              "step_type": "observation",
+              "content": "Africa is the second-largest continent with diverse geography...",
+              "token_count": 8
+            },
+            {
+              "step_type": "think",
+              "content": "Hmm, let me think about this... Hmm, let me think about this... Hmm, let me think about this... Hmm, let me think about this... Hmm, let me think about this... ",
+              "token_count": 201
+            },
+            {
+              "step_type": "search",
+              "content": "tallest mountains world",
+              "token_count": 3
+            },
+            {
+              "step_type": "observation",
+              "content": "The tallest mountains in the world are in the Himalayas...",
+              "token_count": 10
+            },
+            {
+              "step_type": "think",
+              "content": "Hmm, let me think about this... Hmm, let me think about this... Hmm, let me think about this... Hmm, let me think about this... Hmm, let me think about this... Hmm, let me think about this... Hmm, let me think about this... Hmm, let me think about this... Hmm, let me think about this... ",
+              "token_count": 463
+            },
+            {
+              "step_type": "search",
+              "content": "tallest mountains world",
+              "token_count": 3
+            },
+            {
+              "step_type": "observation",
+              "content": "The tallest mountains in the world are in the Himalayas...",
+              "token_count": 10
+            },
+            {
+              "step_type": "think",
+              "content": "Based on the search results, I can now answer the question.",
+              "token_count": 15
+            },
+            {
+              "step_type": "answer",
+              "content": "Mount Elbrus",
+              "token_count": 2
+            }
+          ],
+          "final_answer": "Mount Elbrus",
+          "is_correct": false
+        },
+        {
+          "traj_id": "q003_t11",
+          "steps": [
+            {
+              "step_type": "think",
+              "content": "Hmm, let me think about this... Hmm, let me think about this... Hmm, let me think about this... Hmm, let me think about this... ",
+              "token_count": 446
+            },
+            {
+              "step_type": "search",
+              "content": "African geography",
+              "token_count": 2
+            },
+            {
+              "step_type": "observation",
+              "content": "Africa is the second-largest continent with diverse geography...",
+              "token_count": 8
+            }
+          ],
+          "final_answer": null,
+          "is_correct": false
+        },
+        {
+          "traj_id": "q003_t12",
+          "steps": [
+            {
+              "step_type": "think",
+              "content": "Let me search for specific information about What is the highest mountain in Africa and how tal...",
+              "token_count": 22
+            },
+            {
+              "step_type": "search",
+              "content": "highest mountain Africa",
+              "token_count": 3
+            },
+            {
+              "step_type": "observation",
+              "content": "Mount Kilimanjaro in Tanzania is the highest mountain in Africa at 5,895 meters above sea level.",
+              "token_count": 16
+            },
+            {
+              "step_type": "think",
+              "content": "Let me search for specific information about What is the highest mountain in Africa and how tal...",
+              "token_count": 71
+            },
+            {
+              "step_type": "search",
+              "content": "Kilimanjaro height meters",
+              "token_count": 3
+            },
+            {
+              "step_type": "observation",
+              "content": "Kilimanjaro, standing at 5,895m, is Africa's tallest peak and the world's highest free-standing mountain.",
+              "token_count": 14
+            },
+            {
+              "step_type": "think",
+              "content": "Based on the search results, I can now answer the question.",
+              "token_count": 15
+            },
+            {
+              "step_type": "answer",
+              "content": "Mount Kilimanjaro",
+              "token_count": 2
+            }
+          ],
+          "final_answer": "Mount Kilimanjaro",
+          "is_correct": true
+        },
+        {
+          "traj_id": "q003_t13",
+          "steps": [
+            {
+              "step_type": "think",
+              "content": "I should look up some information. Round 1.",
+              "token_count": 116
+            },
+            {
+              "step_type": "search",
+              "content": "highest mountain Africa",
+              "token_count": 3
+            },
+            {
+              "step_type": "observation",
+              "content": "Mount Kilimanjaro in Tanzania is the highest mountain in Africa at 5,895 meters above sea level.",
+              "token_count": 16
+            },
+            {
+              "step_type": "think",
+              "content": "I should look up some information. Round 2.",
+              "token_count": 161
+            },
+            {
+              "step_type": "search",
+              "content": "tallest mountains world",
+              "token_count": 3
+            },
+            {
+              "step_type": "observation",
+              "content": "Kilimanjaro, standing at 5,895m, is Africa's tallest peak and the world's highest free-standing mountain.",
+              "token_count": 14
+            },
+            {
+              "step_type": "think",
+              "content": "I should look up some information. Round 3.",
+              "token_count": 118
+            },
+            {
+              "step_type": "search",
+              "content": "tallest mountains world",
+              "token_count": 3
+            },
+            {
+              "step_type": "observation",
+              "content": "The tallest mountains in the world are in the Himalayas...",
+              "token_count": 10
+            },
+            {
+              "step_type": "think",
+              "content": "Based on the search results, I can now answer the question.",
+              "token_count": 15
+            },
+            {
+              "step_type": "answer",
+              "content": "Mount Kilimanjaro",
+              "token_count": 2
+            }
+          ],
+          "final_answer": "Mount Kilimanjaro",
+          "is_correct": true
+        },
+        {
+          "traj_id": "q003_t14",
+          "steps": [
+            {
+              "step_type": "think",
+              "content": "Hmm, let me think about this... Hmm, let me think about this... Hmm, let me think about this... Hmm, let me think about this... ",
+              "token_count": 453
+            },
+            {
+              "step_type": "search",
+              "content": "African geography",
+              "token_count": 2
+            },
+            {
+              "step_type": "observation",
+              "content": "Africa is the second-largest continent with diverse geography...",
+              "token_count": 8
+            },
+            {
+              "step_type": "think",
+              "content": "Based on the search results, I can now answer the question.",
+              "token_count": 15
+            },
+            {
+              "step_type": "answer",
+              "content": "Mount Elbrus",
+              "token_count": 2
+            }
+          ],
+          "final_answer": "Mount Elbrus",
+          "is_correct": false
+        },
+        {
+          "traj_id": "q003_t15",
+          "steps": [
+            {
+              "step_type": "think",
+              "content": "Hmm, let me think about this... Hmm, let me think about this... Hmm, let me think about this... Hmm, let me think about this... Hmm, let me think about this... Hmm, let me think about this... Hmm, let me think about this... Hmm, let me think about this... Hmm, let me think about this... ",
+              "token_count": 451
+            },
+            {
+              "step_type": "search",
+              "content": "African geography",
+              "token_count": 2
+            },
+            {
+              "step_type": "observation",
+              "content": "Africa is the second-largest continent with diverse geography...",
+              "token_count": 8
+            }
+          ],
+          "final_answer": null,
+          "is_correct": false
+        }
+      ]
+    },
+    {
+      "group_id": "q004",
+      "question": "Who painted the Mona Lisa and where is it currently displayed?",
+      "ground_truth": "Leonardo da Vinci|Louvre",
+      "trajectories": [
+        {
+          "traj_id": "q004_t00",
+          "steps": [
+            {
+              "step_type": "think",
+              "content": "Let me search for specific information about Who painted the Mona Lisa and where is it currentl...",
+              "token_count": 26
+            },
+            {
+              "step_type": "search",
+              "content": "Mona Lisa painter",
+              "token_count": 3
+            },
+            {
+              "step_type": "observation",
+              "content": "The Mona Lisa was painted by Leonardo da Vinci and is displayed at the Louvre Museum in Paris.",
+              "token_count": 18
+            },
+            {
+              "step_type": "think",
+              "content": "Let me search for specific information about Who painted the Mona Lisa and where is it currentl...",
+              "token_count": 34
+            },
+            {
+              "step_type": "search",
+              "content": "Mona Lisa museum location",
+              "token_count": 4
+            },
+            {
+              "step_type": "observation",
+              "content": "Leonardo da Vinci painted the Mona Lisa between 1503 and 1519. It hangs in the Louvre, Paris.",
+              "token_count": 17
+            },
+            {
+              "step_type": "think",
+              "content": "Let me search for specific information about Who painted the Mona Lisa and where is it currentl...",
+              "token_count": 68
+            },
+            {
+              "step_type": "search",
+              "content": "Italian art Renaissance",
+              "token_count": 3
+            },
+            {
+              "step_type": "observation",
+              "content": "The Renaissance was a period of cultural rebirth in Europe...",
+              "token_count": 10
+            },
+            {
+              "step_type": "think",
+              "content": "Based on the search results, I can now answer the question.",
+              "token_count": 15
+            },
+            {
+              "step_type": "answer",
+              "content": "Leonardo da Vinci",
+              "token_count": 3
+            }
+          ],
+          "final_answer": "Leonardo da Vinci",
+          "is_correct": true
+        },
+        {
+          "traj_id": "q004_t01",
+          "steps": [
+            {
+              "step_type": "think",
+              "content": "I should look up some information. Round 1.",
+              "token_count": 110
+            },
+            {
+              "step_type": "search",
+              "content": "famous paintings",
+              "token_count": 2
+            },
+            {
+              "step_type": "observation",
+              "content": "The Mona Lisa was painted by Leonardo da Vinci and is displayed at the Louvre Museum in Paris.",
+              "token_count": 18
+            },
+            {
+              "step_type": "think",
+              "content": "I should look up some information. Round 2.",
+              "token_count": 85
+            },
+            {
+              "step_type": "search",
+              "content": "Mona Lisa museum location",
+              "token_count": 4
+            },
+            {
+              "step_type": "observation",
+              "content": "Leonardo da Vinci painted the Mona Lisa between 1503 and 1519. It hangs in the Louvre, Paris.",
+              "token_count": 17
+            },
+            {
+              "step_type": "think",
+              "content": "I should look up some information. Round 3.",
+              "token_count": 148
+            },
+            {
+              "step_type": "search",
+              "content": "Italian art Renaissance",
+              "token_count": 3
+            },
+            {
+              "step_type": "observation",
+              "content": "The Renaissance was a period of cultural rebirth in Europe...",
+              "token_count": 10
+            },
+            {
+              "step_type": "think",
+              "content": "Based on the search results, I can now answer the question.",
+              "token_count": 15
+            },
+            {
+              "step_type": "answer",
+              "content": "Michelangelo",
+              "token_count": 1
+            }
+          ],
+          "final_answer": "Michelangelo",
+          "is_correct": false
+        },
+        {
+          "traj_id": "q004_t02",
+          "steps": [
+            {
+              "step_type": "think",
+              "content": "Hmm, let me think about this... Hmm, let me think about this... Hmm, let me think about this... Hmm, let me think about this... Hmm, let me think about this... Hmm, let me think about this... Hmm, let me think about this... Hmm, let me think about this... Hmm, let me think about this... ",
+              "token_count": 318
+            },
+            {
+              "step_type": "search",
+              "content": "famous paintings",
+              "token_count": 2
+            },
+            {
+              "step_type": "observation",
+              "content": "Famous paintings include Starry Night, The Scream, and Girl with a Pearl Earring...",
+              "token_count": 13
+            },
+            {
+              "step_type": "think",
+              "content": "Hmm, let me think about this... Hmm, let me think about this... Hmm, let me think about this... Hmm, let me think about this... Hmm, let me think about this... Hmm, let me think about this... Hmm, let me think about this... Hmm, let me think about this... ",
+              "token_count": 430
+            },
+            {
+              "step_type": "search",
+              "content": "Italian art Renaissance",
+              "token_count": 3
+            },
+            {
+              "step_type": "observation",
+              "content": "The Renaissance was a period of cultural rebirth in Europe...",
+              "token_count": 10
+            },
+            {
+              "step_type": "think",
+              "content": "Based on the search results, I can now answer the question.",
+              "token_count": 15
+            },
+            {
+              "step_type": "answer",
+              "content": "Michelangelo",
+              "token_count": 1
+            }
+          ],
+          "final_answer": "Michelangelo",
+          "is_correct": false
+        },
+        {
+          "traj_id": "q004_t03",
+          "steps": [
+            {
+              "step_type": "think",
+              "content": "Hmm, let me think about this... Hmm, let me think about this... Hmm, let me think about this... Hmm, let me think about this... Hmm, let me think about this... Hmm, let me think about this... Hmm, let me think about this... ",
+              "token_count": 345
+            },
+            {
+              "step_type": "search",
+              "content": "famous paintings",
+              "token_count": 2
+            },
+            {
+              "step_type": "observation",
+              "content": "Famous paintings include Starry Night, The Scream, and Girl with a Pearl Earring...",
+              "token_count": 13
+            }
+          ],
+          "final_answer": null,
+          "is_correct": false
+        },
+        {
+          "traj_id": "q004_t04",
+          "steps": [
+            {
+              "step_type": "think",
+              "content": "Let me search for specific information about Who painted the Mona Lisa and where is it currentl...",
+              "token_count": 56
+            },
+            {
+              "step_type": "search",
+              "content": "Mona Lisa painter",
+              "token_count": 3
+            },
+            {
+              "step_type": "observation",
+              "content": "The Mona Lisa was painted by Leonardo da Vinci and is displayed at the Louvre Museum in Paris.",
+              "token_count": 18
+            },
+            {
+              "step_type": "think",
+              "content": "Based on the search results, I can now answer the question.",
+              "token_count": 15
+            },
+            {
+              "step_type": "answer",
+              "content": "Leonardo da Vinci",
+              "token_count": 3
+            }
+          ],
+          "final_answer": "Leonardo da Vinci",
+          "is_correct": true
+        },
+        {
+          "traj_id": "q004_t05",
+          "steps": [
+            {
+              "step_type": "think",
+              "content": "I should look up some information. Round 1.",
+              "token_count": 93
+            },
+            {
+              "step_type": "search",
+              "content": "Mona Lisa painter",
+              "token_count": 3
+            },
+            {
+              "step_type": "observation",
+              "content": "The Mona Lisa was painted by Leonardo da Vinci and is displayed at the Louvre Museum in Paris.",
+              "token_count": 18
+            },
+            {
+              "step_type": "think",
+              "content": "I should look up some information. Round 2.",
+              "token_count": 105
+            },
+            {
+              "step_type": "search",
+              "content": "Mona Lisa museum location",
+              "token_count": 4
+            },
+            {
+              "step_type": "observation",
+              "content": "Leonardo da Vinci painted the Mona Lisa between 1503 and 1519. It hangs in the Louvre, Paris.",
+              "token_count": 17
+            },
+            {
+              "step_type": "think",
+              "content": "Based on the search results, I can now answer the question.",
+              "token_count": 15
+            },
+            {
+              "step_type": "answer",
+              "content": "Michelangelo",
+              "token_count": 1
+            }
+          ],
+          "final_answer": "Michelangelo",
+          "is_correct": false
+        },
+        {
+          "traj_id": "q004_t06",
+          "steps": [
+            {
+              "step_type": "think",
+              "content": "Hmm, let me think about this... Hmm, let me think about this... Hmm, let me think about this... Hmm, let me think about this... Hmm, let me think about this... ",
+              "token_count": 495
+            },
+            {
+              "step_type": "search",
+              "content": "famous paintings",
+              "token_count": 2
+            },
+            {
+              "step_type": "observation",
+              "content": "Famous paintings include Starry Night, The Scream, and Girl with a Pearl Earring...",
+              "token_count": 13
+            },
+            {
+              "step_type": "think",
+              "content": "Based on the search results, I can now answer the question.",
+              "token_count": 15
+            },
+            {
+              "step_type": "answer",
+              "content": "Michelangelo",
+              "token_count": 1
+            }
+          ],
+          "final_answer": "Michelangelo",
+          "is_correct": false
+        },
+        {
+          "traj_id": "q004_t07",
+          "steps": [
+            {
+              "step_type": "think",
+              "content": "Hmm, let me think about this... Hmm, let me think about this... Hmm, let me think about this... ",
+              "token_count": 476
+            },
+            {
+              "step_type": "search",
+              "content": "famous paintings",
+              "token_count": 2
+            },
+            {
+              "step_type": "observation",
+              "content": "Famous paintings include Starry Night, The Scream, and Girl with a Pearl Earring...",
+              "token_count": 13
+            },
+            {
+              "step_type": "think",
+              "content": "Hmm, let me think about this... Hmm, let me think about this... Hmm, let me think about this... Hmm, let me think about this... ",
+              "token_count": 366
+            },
+            {
+              "step_type": "search",
+              "content": "Italian art Renaissance",
+              "token_count": 3
+            },
+            {
+              "step_type": "observation",
+              "content": "The Renaissance was a period of cultural rebirth in Europe...",
+              "token_count": 10
+            }
+          ],
+          "final_answer": null,
+          "is_correct": false
+        },
+        {
+          "traj_id": "q004_t08",
+          "steps": [
+            {
+              "step_type": "think",
+              "content": "Let me search for specific information about Who painted the Mona Lisa and where is it currentl...",
+              "token_count": 46
+            },
+            {
+              "step_type": "search",
+              "content": "Mona Lisa painter",
+              "token_count": 3
+            },
+            {
+              "step_type": "observation",
+              "content": "The Mona Lisa was painted by Leonardo da Vinci and is displayed at the Louvre Museum in Paris.",
+              "token_count": 18
+            },
+            {
+              "step_type": "think",
+              "content": "Let me search for specific information about Who painted the Mona Lisa and where is it currentl...",
+              "token_count": 22
+            },
+            {
+              "step_type": "search",
+              "content": "Mona Lisa museum location",
+              "token_count": 4
+            },
+            {
+              "step_type": "observation",
+              "content": "Leonardo da Vinci painted the Mona Lisa between 1503 and 1519. It hangs in the Louvre, Paris.",
+              "token_count": 17
+            },
+            {
+              "step_type": "think",
+              "content": "Let me search for specific information about Who painted the Mona Lisa and where is it currentl...",
+              "token_count": 50
+            },
+            {
+              "step_type": "search",
+              "content": "Italian art Renaissance",
+              "token_count": 3
+            },
+            {
+              "step_type": "observation",
+              "content": "The Renaissance was a period of cultural rebirth in Europe...",
+              "token_count": 10
+            },
+            {
+              "step_type": "think",
+              "content": "Based on the search results, I can now answer the question.",
+              "token_count": 15
+            },
+            {
+              "step_type": "answer",
+              "content": "Leonardo da Vinci",
+              "token_count": 3
+            }
+          ],
+          "final_answer": "Leonardo da Vinci",
+          "is_correct": true
+        },
+        {
+          "traj_id": "q004_t09",
+          "steps": [
+            {
+              "step_type": "think",
+              "content": "I should look up some information. Round 1.",
+              "token_count": 120
+            },
+            {
+              "step_type": "search",
+              "content": "Mona Lisa painter",
+              "token_count": 3
+            },
+            {
+              "step_type": "observation",
+              "content": "The Mona Lisa was painted by Leonardo da Vinci and is displayed at the Louvre Museum in Paris.",
+              "token_count": 18
+            },
+            {
+              "step_type": "think",
+              "content": "Based on the search results, I can now answer the question.",
+              "token_count": 15
+            },
+            {
+              "step_type": "answer",
+              "content": "Leonardo da Vinci",
+              "token_count": 3
+            }
+          ],
+          "final_answer": "Leonardo da Vinci",
+          "is_correct": true
+        },
+        {
+          "traj_id": "q004_t10",
+          "steps": [
+            {
+              "step_type": "think",
+              "content": "Hmm, let me think about this... Hmm, let me think about this... Hmm, let me think about this... Hmm, let me think about this... Hmm, let me think about this... Hmm, let me think about this... Hmm, let me think about this... Hmm, let me think about this... Hmm, let me think about this... Hmm, let me think about this... ",
+              "token_count": 432
+            },
+            {
+              "step_type": "search",
+              "content": "famous paintings",
+              "token_count": 2
+            },
+            {
+              "step_type": "observation",
+              "content": "Famous paintings include Starry Night, The Scream, and Girl with a Pearl Earring...",
+              "token_count": 13
+            },
+            {
+              "step_type": "think",
+              "content": "Hmm, let me think about this... Hmm, let me think about this... Hmm, let me think about this... ",
+              "token_count": 498
+            },
+            {
+              "step_type": "search",
+              "content": "Italian art Renaissance",
+              "token_count": 3
+            },
+            {
+              "step_type": "observation",
+              "content": "The Renaissance was a period of cultural rebirth in Europe...",
+              "token_count": 10
+            },
+            {
+              "step_type": "think",
+              "content": "Hmm, let me think about this... Hmm, let me think about this... Hmm, let me think about this... Hmm, let me think about this... Hmm, let me think about this... Hmm, let me think about this... Hmm, let me think about this... ",
+              "token_count": 245
+            },
+            {
+              "step_type": "search",
+              "content": "Italian art Renaissance",
+              "token_count": 3
+            },
+            {
+              "step_type": "observation",
+              "content": "The Renaissance was a period of cultural rebirth in Europe...",
+              "token_count": 10
+            },
+            {
+              "step_type": "think",
+              "content": "Based on the search results, I can now answer the question.",
+              "token_count": 15
+            },
+            {
+              "step_type": "answer",
+              "content": "Raphael",
+              "token_count": 1
+            }
+          ],
+          "final_answer": "Raphael",
+          "is_correct": false
+        },
+        {
+          "traj_id": "q004_t11",
+          "steps": [
+            {
+              "step_type": "think",
+              "content": "Hmm, let me think about this... Hmm, let me think about this... Hmm, let me think about this... Hmm, let me think about this... Hmm, let me think about this... Hmm, let me think about this... Hmm, let me think about this... Hmm, let me think about this... ",
+              "token_count": 407
+            },
+            {
+              "step_type": "search",
+              "content": "famous paintings",
+              "token_count": 2
+            },
+            {
+              "step_type": "observation",
+              "content": "Famous paintings include Starry Night, The Scream, and Girl with a Pearl Earring...",
+              "token_count": 13
+            },
+            {
+              "step_type": "think",
+              "content": "Hmm, let me think about this... Hmm, let me think about this... Hmm, let me think about this... Hmm, let me think about this... Hmm, let me think about this... Hmm, let me think about this... Hmm, let me think about this... Hmm, let me think about this... Hmm, let me think about this... Hmm, let me think about this... ",
+              "token_count": 336
+            },
+            {
+              "step_type": "search",
+              "content": "Italian art Renaissance",
+              "token_count": 3
+            },
+            {
+              "step_type": "observation",
+              "content": "The Renaissance was a period of cultural rebirth in Europe...",
+              "token_count": 10
+            }
+          ],
+          "final_answer": null,
+          "is_correct": false
+        },
+        {
+          "traj_id": "q004_t12",
+          "steps": [
+            {
+              "step_type": "think",
+              "content": "Let me search for specific information about Who painted the Mona Lisa and where is it currentl...",
+              "token_count": 24
+            },
+            {
+              "step_type": "search",
+              "content": "Mona Lisa painter",
+              "token_count": 3
+            },
+            {
+              "step_type": "observation",
+              "content": "The Mona Lisa was painted by Leonardo da Vinci and is displayed at the Louvre Museum in Paris.",
+              "token_count": 18
+            },
+            {
+              "step_type": "think",
+              "content": "Based on the search results, I can now answer the question.",
+              "token_count": 15
+            },
+            {
+              "step_type": "answer",
+              "content": "Leonardo da Vinci",
+              "token_count": 3
+            }
+          ],
+          "final_answer": "Leonardo da Vinci",
+          "is_correct": true
+        },
+        {
+          "traj_id": "q004_t13",
+          "steps": [
+            {
+              "step_type": "think",
+              "content": "I should look up some information. Round 1.",
+              "token_count": 191
+            },
+            {
+              "step_type": "search",
+              "content": "famous paintings",
+              "token_count": 2
+            },
+            {
+              "step_type": "observation",
+              "content": "Famous paintings include Starry Night, The Scream, and Girl with a Pearl Earring...",
+              "token_count": 13
+            },
+            {
+              "step_type": "think",
+              "content": "I should look up some information. Round 2.",
+              "token_count": 169
+            },
+            {
+              "step_type": "search",
+              "content": "Italian art Renaissance",
+              "token_count": 3
+            },
+            {
+              "step_type": "observation",
+              "content": "The Renaissance was a period of cultural rebirth in Europe...",
+              "token_count": 10
+            },
+            {
+              "step_type": "think",
+              "content": "I should look up some information. Round 3.",
+              "token_count": 79
+            },
+            {
+              "step_type": "search",
+              "content": "Italian art Renaissance",
+              "token_count": 3
+            },
+            {
+              "step_type": "observation",
+              "content": "The Renaissance was a period of cultural rebirth in Europe...",
+              "token_count": 10
+            },
+            {
+              "step_type": "think",
+              "content": "Based on the search results, I can now answer the question.",
+              "token_count": 15
+            },
+            {
+              "step_type": "answer",
+              "content": "Leonardo da Vinci",
+              "token_count": 3
+            }
+          ],
+          "final_answer": "Leonardo da Vinci",
+          "is_correct": true
+        },
+        {
+          "traj_id": "q004_t14",
+          "steps": [
+            {
+              "step_type": "think",
+              "content": "Hmm, let me think about this... Hmm, let me think about this... Hmm, let me think about this... Hmm, let me think about this... ",
+              "token_count": 192
+            },
+            {
+              "step_type": "search",
+              "content": "famous paintings",
+              "token_count": 2
+            },
+            {
+              "step_type": "observation",
+              "content": "Famous paintings include Starry Night, The Scream, and Girl with a Pearl Earring...",
+              "token_count": 13
+            },
+            {
+              "step_type": "think",
+              "content": "Hmm, let me think about this... Hmm, let me think about this... Hmm, let me think about this... Hmm, let me think about this... Hmm, let me think about this... Hmm, let me think about this... Hmm, let me think about this... Hmm, let me think about this... Hmm, let me think about this... Hmm, let me think about this... ",
+              "token_count": 386
+            },
+            {
+              "step_type": "search",
+              "content": "Italian art Renaissance",
+              "token_count": 3
+            },
+            {
+              "step_type": "observation",
+              "content": "The Renaissance was a period of cultural rebirth in Europe...",
+              "token_count": 10
+            },
+            {
+              "step_type": "think",
+              "content": "Based on the search results, I can now answer the question.",
+              "token_count": 15
+            },
+            {
+              "step_type": "answer",
+              "content": "Michelangelo",
+              "token_count": 1
+            }
+          ],
+          "final_answer": "Michelangelo",
+          "is_correct": false
+        },
+        {
+          "traj_id": "q004_t15",
+          "steps": [
+            {
+              "step_type": "think",
+              "content": "Hmm, let me think about this... Hmm, let me think about this... Hmm, let me think about this... Hmm, let me think about this... Hmm, let me think about this... Hmm, let me think about this... Hmm, let me think about this... Hmm, let me think about this... ",
+              "token_count": 485
+            },
+            {
+              "step_type": "search",
+              "content": "famous paintings",
+              "token_count": 2
+            },
+            {
+              "step_type": "observation",
+              "content": "Famous paintings include Starry Night, The Scream, and Girl with a Pearl Earring...",
+              "token_count": 13
+            }
+          ],
+          "final_answer": null,
+          "is_correct": false
+        }
+      ]
+    }
+  ]
+}
